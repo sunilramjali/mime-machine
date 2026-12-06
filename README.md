@@ -8,6 +8,7 @@ A one-laptop party game built for the Manus 2.0 + Mirelo one-day game jam. Playe
 
 ## Demo
 
+- **45-second narrated explainer:** [`demo/mime-machine-explainer.mp4`](demo/mime-machine-explainer.mp4) — voice-over walkthrough of what the game is, how the Foley judge works, the impostor round and the highlight reel.
 - **65-second demo video:** [`demo/mime-machine-demo.mp4`](demo/mime-machine-demo.mp4) — a real recorded game (room F3GXY9) cut together with captions: Maya mimes "Wash the dishes" for 45, Leo mimes "Chop an onion" for 62, and the impostor escapes with 1 of 2 votes.
 - **Read-only demo site:** https://mimedemo-ibxxjrwl.manus.space — the same run told as a scrollable page, with the replays, the reveal screens and an interactive sample round. Ask the host for access if the link is still private.
 
