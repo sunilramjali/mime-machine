@@ -1,0 +1,16 @@
+[
+  {"prompt": "Rip wrapping paper", "family": "cloth", "difficulty": 1},
+  {"prompt": "Ring sleigh bells", "family": "music", "difficulty": 1},
+  {"prompt": "Crack a Christmas cracker", "family": "impact", "difficulty": 2},
+  {"prompt": "Pour mulled wine", "family": "liquid", "difficulty": 2},
+  {"prompt": "Light a candle with a match", "family": "nature", "difficulty": 2},
+  {"prompt": "Shake a snow globe", "family": "nature", "difficulty": 2},
+  {"prompt": "Stuff a turkey", "family": "food", "difficulty": 3},
+  {"prompt": "Wind a music box", "family": "music", "difficulty": 3},
+  {"prompt": "Stomp snow off your boots", "family": "nature", "difficulty": 1},
+  {"prompt": "Hang a bauble on the tree", "family": "mechanical", "difficulty": 2},
+  {"prompt": "Slice a Christmas cake", "family": "food", "difficulty": 2},
+  {"prompt": "Unwrap a chocolate", "family": "cloth", "difficulty": 2},
+  {"prompt": "Blow out a candle", "family": "nature", "difficulty": 2},
+  {"prompt": "Carve a turkey", "family": "food", "difficulty": 3}
+]

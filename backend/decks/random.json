@@ -1,0 +1,16 @@
+[
+  {"prompt": "Gallop like a horse", "family": "impact", "difficulty": 2},
+  {"prompt": "Fly a kite", "family": "cloth", "difficulty": 3},
+  {"prompt": "Brush your teeth", "family": "liquid", "difficulty": 2},
+  {"prompt": "Pump a bicycle tire", "family": "mechanical", "difficulty": 2},
+  {"prompt": "Squeeze a rubber duck", "family": "nature", "difficulty": 1},
+  {"prompt": "Juggle three balls", "family": "impact", "difficulty": 3},
+  {"prompt": "Open an umbrella", "family": "cloth", "difficulty": 2},
+  {"prompt": "Sharpen a pencil", "family": "mechanical", "difficulty": 2},
+  {"prompt": "Blow bubbles", "family": "liquid", "difficulty": 2},
+  {"prompt": "Wind a wristwatch", "family": "mechanical", "difficulty": 3},
+  {"prompt": "Crunch autumn leaves", "family": "nature", "difficulty": 2},
+  {"prompt": "Play a tambourine", "family": "music", "difficulty": 2},
+  {"prompt": "Slam a car door", "family": "impact", "difficulty": 1},
+  {"prompt": "Spray a garden hose", "family": "liquid", "difficulty": 2}
+]

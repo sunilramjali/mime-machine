@@ -1,0 +1,160 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --lime: #d8ff3e;
+  --pink: #ff4fa3;
+  --cyan: #5ce1ff;
+  --orange: #ffb347;
+  --ink: #0a0a0f;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  @apply bg-ink text-white font-body antialiased;
+  background-image:
+    radial-gradient(900px 600px at 8% -10%, rgba(216, 255, 62, 0.11), transparent 60%),
+    radial-gradient(800px 500px at 100% 0%, rgba(255, 79, 163, 0.1), transparent 55%),
+    radial-gradient(700px 700px at 50% 120%, rgba(92, 225, 255, 0.06), transparent 60%);
+  background-attachment: fixed;
+}
+
+::selection {
+  background: var(--lime);
+  color: var(--ink);
+}
+
+.display {
+  font-family: "Archivo Black", system-ui, sans-serif;
+  letter-spacing: -0.035em;
+  line-height: 0.92;
+}
+
+.stage {
+  @apply mx-auto w-full max-w-6xl px-5 md:px-8;
+}
+
+.card {
+  @apply rounded-[28px] border border-white/10 bg-panel/90 shadow-pop backdrop-blur;
+}
+
+.card-soft {
+  @apply rounded-3xl border border-white/10 bg-white/[0.04];
+}
+
+.chip {
+  @apply inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.18em] text-white/80;
+}
+
+.chip-pink {
+  @apply inline-flex items-center gap-2 rounded-full border border-pink/40 bg-pink/10 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.18em] text-pink;
+}
+
+.btn {
+  @apply inline-flex select-none items-center justify-center gap-2 rounded-full font-bold transition-all duration-150 active:translate-y-[2px] active:scale-[0.99] disabled:pointer-events-none disabled:opacity-40;
+}
+
+.btn-primary {
+  @apply btn bg-lime px-8 py-4 text-lg text-ink hover:brightness-110;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.45), 0 0 40px rgba(216, 255, 62, 0.18);
+}
+
+.btn-pink {
+  @apply btn bg-pink px-8 py-4 text-lg text-white hover:brightness-110;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.45), 0 0 40px rgba(255, 79, 163, 0.2);
+}
+
+.btn-ghost {
+  @apply btn border border-white/15 bg-white/5 px-6 py-3 text-white/90 hover:bg-white/10;
+}
+
+.btn-small {
+  @apply rounded-full px-4 py-2 text-sm;
+}
+
+.input {
+  @apply w-full rounded-2xl border border-white/10 bg-black/30 px-5 py-4 text-lg text-white outline-none transition placeholder:text-white/25 focus:border-lime/70 focus:ring-2 focus:ring-lime/20;
+}
+
+.muted {
+  @apply text-muted;
+}
+
+.hairline {
+  @apply border-t border-white/10;
+}
+
+.score-number {
+  font-variant-numeric: tabular-nums;
+}
+
+.title-shadow {
+  text-shadow: 0 4px 0 rgba(0, 0, 0, 0.55);
+}
+
+.scanlines {
+  position: relative;
+}
+.scanlines::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.025) 0px,
+    rgba(255, 255, 255, 0.025) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+  border-radius: inherit;
+}
+
+.ring-track {
+  stroke: rgba(255, 255, 255, 0.12);
+}
+.ring-fill {
+  stroke: var(--pink);
+  transition: stroke-dashoffset 0.1s linear;
+}
+
+.mirror {
+  transform: scaleX(-1);
+}
+
+.framing-oval {
+  border: 2px dashed rgba(216, 255, 62, 0.55);
+  border-radius: 50%;
+  box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.18);
+}
+
+.bar {
+  background: linear-gradient(90deg, var(--lime), #a8e82a);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes wave {
+  0%,
+  100% {
+    transform: scaleY(0.3);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+.wave-bar {
+  animation: wave 1.05s ease-in-out infinite;
+  transform-origin: bottom;
+}

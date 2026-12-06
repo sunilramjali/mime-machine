@@ -1,0 +1,77 @@
+[
+  {
+    "prompt": "Pour a cup of tea",
+    "family": "liquid",
+    "difficulty": 1
+  },
+  {
+    "prompt": "Chop an onion",
+    "family": "food",
+    "difficulty": 2
+  },
+  {
+    "prompt": "Open a squeaky fridge",
+    "family": "mechanical",
+    "difficulty": 2
+  },
+  {
+    "prompt": "Whisk eggs in a bowl",
+    "family": "food",
+    "difficulty": 2
+  },
+  {
+    "prompt": "Spray cooking oil",
+    "family": "mechanical",
+    "difficulty": 3
+  },
+  {
+    "prompt": "Crush a garlic clove",
+    "family": "food",
+    "difficulty": 2
+  },
+  {
+    "prompt": "Boil a kettle",
+    "family": "liquid",
+    "difficulty": 2
+  },
+  {
+    "prompt": "Grate cheese",
+    "family": "food",
+    "difficulty": 3
+  },
+  {
+    "prompt": "Shake a cocktail",
+    "family": "liquid",
+    "difficulty": 2
+  },
+  {
+    "prompt": "Peel a potato",
+    "family": "food",
+    "difficulty": 3
+  },
+  {
+    "prompt": "Toast with a toaster",
+    "family": "mechanical",
+    "difficulty": 2
+  },
+  {
+    "prompt": "Scoop ice cream",
+    "family": "food",
+    "difficulty": 2
+  },
+  {
+    "prompt": "Light a gas stove",
+    "family": "mechanical",
+    "difficulty": 3
+  },
+  {
+    "prompt": "Roll out dough",
+    "family": "food",
+    "difficulty": 3
+  },
+  {
+    "prompt": "Wash the dishes",
+    "family": "liquid",
+    "difficulty": 2
+  }
+]

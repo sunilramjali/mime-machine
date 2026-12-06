@@ -1,0 +1,16 @@
+[
+  {"prompt": "Type on a keyboard", "family": "mechanical", "difficulty": 1},
+  {"prompt": "Staple a document", "family": "mechanical", "difficulty": 2},
+  {"prompt": "Hole punch paper", "family": "mechanical", "difficulty": 2},
+  {"prompt": "Rip a sheet of paper", "family": "cloth", "difficulty": 1},
+  {"prompt": "Answer a ringing phone", "family": "mechanical", "difficulty": 2},
+  {"prompt": "Click a computer mouse", "family": "mechanical", "difficulty": 2},
+  {"prompt": "Shred a document", "family": "mechanical", "difficulty": 3},
+  {"prompt": "Zip a laptop bag", "family": "cloth", "difficulty": 2},
+  {"prompt": "Swivel in an office chair", "family": "mechanical", "difficulty": 3},
+  {"prompt": "Print a document", "family": "mechanical", "difficulty": 3},
+  {"prompt": "Stick a Post-it note", "family": "cloth", "difficulty": 3},
+  {"prompt": "Sharpen a pencil", "family": "mechanical", "difficulty": 3},
+  {"prompt": "Push a squeaky trolley", "family": "mechanical", "difficulty": 2},
+  {"prompt": "Uncap a marker", "family": "mechanical", "difficulty": 2}
+]

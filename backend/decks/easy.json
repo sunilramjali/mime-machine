@@ -1,0 +1,14 @@
+[
+  {"prompt": "Knock on a door", "family": "impact", "difficulty": 1},
+  {"prompt": "Pour a cup of tea", "family": "liquid", "difficulty": 1},
+  {"prompt": "Type on a keyboard", "family": "mechanical", "difficulty": 1},
+  {"prompt": "Zip up a jacket", "family": "cloth", "difficulty": 1},
+  {"prompt": "Clap your hands", "family": "impact", "difficulty": 1},
+  {"prompt": "Rip a sheet of paper", "family": "cloth", "difficulty": 1},
+  {"prompt": "Stomp in big boots", "family": "impact", "difficulty": 1},
+  {"prompt": "Pop a balloon", "family": "impact", "difficulty": 2},
+  {"prompt": "Crack an egg", "family": "food", "difficulty": 2},
+  {"prompt": "Ring a doorbell", "family": "mechanical", "difficulty": 2},
+  {"prompt": "Shake a spray can", "family": "mechanical", "difficulty": 2},
+  {"prompt": "Whisk eggs in a bowl", "family": "food", "difficulty": 2}
+]

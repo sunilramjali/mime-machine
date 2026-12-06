@@ -1,0 +1,14 @@
+[
+  {"main": "Pour a cup of tea", "decoy": "Pour a bowl of cereal"},
+  {"main": "Knock on a door", "decoy": "Hammer a nail"},
+  {"main": "Type on a keyboard", "decoy": "Sew with a needle"},
+  {"main": "Zip up a jacket", "decoy": "Rip a sheet of paper"},
+  {"main": "Clap your hands", "decoy": "Pop a balloon"},
+  {"main": "Crack an egg", "decoy": "Crush a can"},
+  {"main": "Ring a doorbell", "decoy": "Answer a ringing phone"},
+  {"main": "Shake a spray can", "decoy": "Shake a cocktail"},
+  {"main": "Chop an onion", "decoy": "Staple a document"},
+  {"main": "Boil a kettle", "decoy": "Steam a window"},
+  {"main": "Shake a snow globe", "decoy": "Shake a spray can"},
+  {"main": "Rip wrapping paper", "decoy": "Rip a sheet of paper"}
+]
